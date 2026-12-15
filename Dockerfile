@@ -2,7 +2,7 @@ FROM node:22-alpine
 
 WORKDIR /app
 
-# 의존성 설치 및 프로덕션 프론트엔드 빌드
+# ?�존???�치 �??�로?�션 ?�론?�엔??빌드
 COPY package*.json ./
 RUN npm ci
 
@@ -21,6 +21,5 @@ ENV DATA_DIR=/var/data
 RUN mkdir -p /var/data
 
 EXPOSE 3001
-VOLUME ["/var/data"]
 
 CMD ["npm", "start"]
